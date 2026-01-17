@@ -1,0 +1,10 @@
+<svg width="80" height="140" viewBox="0 0 80 140" xmlns="http://www.w3.org/2000/svg">
+    <path d="M25 130 L35 25 L45 105 L55 10" 
+          stroke="#ccff00" stroke-width="12" fill="none" 
+          stroke-linecap="round" stroke-linejoin="round" 
+          style="filter: drop-shadow(0 0 5px #ccff00);" />
+    <path d="M25 130 L35 25 L45 105 L55 10" 
+          stroke="white" stroke-width="3" fill="none" 
+          stroke-linecap="round" stroke-linejoin="round" 
+          opacity="0.8" />
+</svg>

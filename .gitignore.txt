@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Node/Vue
+node_modules/
+dist/
+
+# Adatbázis és környezeti fájlok
+data/
+db.sqlite3
+.env
+
+# Docker logok
+*.log

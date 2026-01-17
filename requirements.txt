@@ -1,0 +1,4 @@
+django
+tzdata
+djangorestframework
+django-cors-headers

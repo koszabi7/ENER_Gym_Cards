@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <title>ENER Gym Cards - Foglalás</title>
+    <style>
+        body { font-family: sans-serif; max-width: 400px; margin: 50px auto; padding: 20px; }
+        form { background: #f9f9f9; padding: 20px; border-radius: 8px; border: 1px solid #ddd; }
+        button { background: #007bff; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 4px; width: 100%; margin-top: 10px; }
+        input { width: 100%; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+    <h2>Meeting bejelentkezés</h2>
+    
+    <form method="post">
+        {% csrf_token %} {{ form.as_p }}  <button type="submit">Küldés</button>
+    </form>
+</body>
+</html>
